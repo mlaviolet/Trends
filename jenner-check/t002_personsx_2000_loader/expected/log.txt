@@ -1,0 +1,125 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT PEP001X defined (1 ranges).
+NOTE: FORMAT PEP002X defined (1 ranges).
+NOTE: FORMAT $PEP004X defined (1 ranges).
+NOTE: FORMAT $PEP005X defined (1 ranges).
+NOTE: FORMAT PEP006X defined (4 ranges).
+NOTE: FORMAT PEP007X defined (2 ranges).
+NOTE: FORMAT PEP008X defined (3 ranges).
+NOTE: FORMAT PEP009X defined (8 ranges).
+NOTE: FORMAT PEP010X defined (9 ranges).
+NOTE: FORMAT $PEP011X defined (15 ranges).
+NOTE: FORMAT $PEP012X defined (5 ranges).
+NOTE: FORMAT PEP013X defined (2 ranges).
+NOTE: FORMAT PEP014X defined (4 ranges).
+NOTE: FORMAT PEP015X defined (13 ranges).
+NOTE: FORMAT PEP016X defined (4 ranges).
+NOTE: FORMAT PEP017X defined (9 ranges).
+NOTE: FORMAT PEP018X defined (6 ranges).
+NOTE: FORMAT PEP019X defined (6 ranges).
+NOTE: FORMAT PEP020X defined (4 ranges).
+NOTE: FORMAT PEP021X defined (9 ranges).
+NOTE: FORMAT PEP022X defined (8 ranges).
+NOTE: FORMAT PEP023X defined (3 ranges).
+NOTE: FORMAT PEP024X defined (4 ranges).
+NOTE: FORMAT PEP025X defined (2 ranges).
+NOTE: FORMAT PEP026X defined (10 ranges).
+NOTE: FORMAT PEP027X defined (6 ranges).
+NOTE: FORMAT PEP028X defined (8 ranges).
+NOTE: FORMAT PEP029X defined (9 ranges).
+NOTE: FORMAT PEP030X defined (7 ranges).
+NOTE: FORMAT PEP031X defined (19 ranges).
+NOTE: FORMAT $PEP032X defined (2 ranges).
+NOTE: FORMAT $PEP033X defined (3 ranges).
+NOTE: FORMAT PEP034X defined (16 ranges).
+NOTE: FORMAT $PEP036X defined (3 ranges).
+NOTE: FORMAT PEP037X defined (2 ranges).
+NOTE: FORMAT $PEP038X defined (3 ranges).
+NOTE: FORMAT PEP039X defined (10 ranges).
+NOTE: FORMAT $PEP040X defined (6 ranges).
+NOTE: FORMAT PEP041X defined (9 ranges).
+NOTE: FORMAT $PEP042X defined (6 ranges).
+NOTE: FORMAT $PEP044X defined (6 ranges).
+NOTE: FORMAT PEP045X defined (5 ranges).
+NOTE: FORMAT PEP046X defined (12 ranges).
+NOTE: FORMAT PEP048X defined (1 ranges).
+NOTE: FORMAT PEP049X defined (5 ranges).
+NOTE: FORMAT PEP051X defined (6 ranges).
+NOTE: FORMAT PEP052X defined (7 ranges).
+NOTE: FORMAT PEP053X defined (6 ranges).
+NOTE: FORMAT PEP054X defined (4 ranges).
+NOTE: FORMAT PEP055X defined (4 ranges).
+NOTE: FORMAT PEP056X defined (7 ranges).
+NOTE: FORMAT PEP073X defined (7 ranges).
+NOTE: FORMAT PEP074X defined (5 ranges).
+NOTE: FORMAT PEP076X defined (6 ranges).
+NOTE: FORMAT PEP077X defined (3 ranges).
+NOTE: FORMAT PEP078X defined (7 ranges).
+NOTE: FORMAT PEP079X defined (7 ranges).
+NOTE: FORMAT PEP080X defined (9 ranges).
+NOTE: FORMAT PEP081X defined (6 ranges).
+NOTE: FORMAT PEP095X defined (7 ranges).
+NOTE: FORMAT PEP133X defined (7 ranges).
+NOTE: FORMAT PEP255X defined (7 ranges).
+NOTE: FORMAT PEP256X defined (9 ranges).
+NOTE: FORMAT PEP274X defined (11 ranges).
+NOTE: FORMAT PEP287X defined (10 ranges).
+NOTE: FORMAT PEP323X defined (4 ranges).
+NOTE: FORMAT PEP372X defined (4 ranges).
+NOTE: FORMAT PEP373X defined (4 ranges).
+NOTE: FORMAT PEP374X defined (8 ranges).
+NOTE: FORMAT PEP378X defined (5 ranges).
+NOTE: FORMAT PEP379X defined (5 ranges).
+NOTE: FORMAT PEP381X defined (5 ranges).
+NOTE: FORMAT PEP383X defined (5 ranges).
+NOTE: FORMAT PEP385X defined (5 ranges).
+NOTE: FORMAT PEP387X defined (5 ranges).
+NOTE: FORMAT PEP401X defined (6 ranges).
+NOTE: FORMAT PEP402X defined (8 ranges).
+NOTE: FORMAT PEP408X defined (7 ranges).
+NOTE: FORMAT PEP411X defined (6 ranges).
+NOTE: FORMAT PEP412X defined (6 ranges).
+NOTE: FORMAT PEP425X defined (4 ranges).
+NOTE: FORMAT PEP426X defined (7 ranges).
+NOTE: FORMAT PEP427X defined (9 ranges).
+NOTE: FORMAT PEP435X defined (6 ranges).
+NOTE: FORMAT PEP436X defined (9 ranges).
+NOTE: FORMAT PEP437X defined (6 ranges).
+NOTE: FORMAT PEP490X defined (8 ranges).
+NOTE: FORMAT PEP494X defined (5 ranges).
+NOTE: FORMAT PEP495X defined (9 ranges).
+NOTE: FORMAT PEP512X defined (5 ranges).
+NOTE: FORMAT PEP513X defined (9 ranges).
+NOTE: FORMAT PEP514X defined (12 ranges).
+NOTE: FORMAT PEP516X defined (7 ranges).
+NOTE: FORMAT PEP517X defined (5 ranges).
+NOTE: FORMAT PEP520X defined (16 ranges).
+NOTE: FORMAT PEP521X defined (13 ranges).
+NOTE: FORMAT PEP523X defined (8 ranges).
+NOTE: FORMAT PEP524X defined (6 ranges).
+NOTE: FORMAT PEP526X defined (11 ranges).
+NOTE: FORMAT PEP529X defined (6 ranges).
+NOTE: FORMAT PEP530X defined (15 ranges).
+NOTE: FORMAT PEP547X defined (16 ranges).
+NOTE: FORMAT PEP548X defined (5 ranges).
+NOTE: FORMAT PEP549X defined (16 ranges).
+NOTE: FORMAT PEP550X defined (6 ranges).
+NOTE: FORMAT PEP554X defined (5 ranges).
+NOTE: DATA personsx
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote personsx (6 rows, 557 columns).
+NOTE: DATA elapsed:
+  wall  0.01 seconds
+  cpu   0.01 seconds
+NOTE: PROC CONTENTS data=personsx
+
+NOTE: PROC CONTENTS completed: 6 observations, 557 variables
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

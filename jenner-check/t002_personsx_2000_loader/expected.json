@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T12:50:00Z",
+  "_captured_run_id": "r_ab813807802e494aa14d3191b531ff87",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote personsx (6 rows, 557 columns).",
+    "NOTE: PROC CONTENTS completed: 6 observations, 557 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-08-17T12:50:00Z",
+  "_captured_run_id": "r_9e5fc5b3eb99497592b47e97faeebb12",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote WORK.nhis (16 rows, 10 columns).",
+    "NOTE: Wrote nhis00_15 (16 rows, 18 columns).",
+    "NOTE: PROC SURVEYFREQ completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
