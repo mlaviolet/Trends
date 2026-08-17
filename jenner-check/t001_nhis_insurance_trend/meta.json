@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_nhis_insurance_trend",
+  "source_file": "NHIS/test.sas",
+  "source_blob_sha": "d8b71e49efc9f3e9161a692b6cfd0e7f849e8377",
+  "source_commit": "41210f201f3f123422112f885430ed81511eb305",
+  "notes": "NCHS 'Guidelines for Analysis of Trends' insurance-type recode + PROC FREQ + PROC SURVEYFREQ, reproduced from the repo's NHIS/test.sas. Replaced the PROC IMPORT of a hardcoded local CSV (C:\\Users\\michael.j.laviolette\\...\\nhis.csv, not present in repo) with an inline DATALINES block carrying the same 10 columns (SRVY_YR AGE_P MEDICAID PRIVATE NOTCOV OTHPUB SCHIP STRATUM PSU WTFA_SA) the script reads, spanning pre-2004/2004-2007/post-2007 survey years to exercise all three recode branches. Dropped the interactive-only 'DM \"CLEAR LOG; CLEAR OUT;\"' statement and the trailing 'proc sort data=nh00_15' step, which references a dataset name (nh00_15) that was never created anywhere in the script (nhis00_15 is the actual dataset) -- an unused/orphaned step in the original whose output nothing downstream reads."
+}

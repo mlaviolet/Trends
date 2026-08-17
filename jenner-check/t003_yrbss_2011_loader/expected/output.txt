@@ -1,0 +1,237 @@
+                                               CONTENTS OF 2011 YRBS LOAD
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: yrbs2011
+Observations:  4
+Variables:     206
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format  Label
+---  --------  ----  -----  ------  ----------------------------------------
+  1  BMIPCT     Num      8          Body Mass Index Percentage
+  2  PSU        Num      8          PSU
+  3  Q1        Char      1          How old are you
+  4  Q10       Char      1          How often ride w/drinking driver 30 days
+  5  Q11       Char      1          How often drive while drinking 30 days
+  6  Q12       Char      1          Carried weapon 30 days
+  7  Q13       Char      1          Carried gun 30 days
+  8  Q14       Char      1          Carried weapon at school 30 days
+  9  Q15       Char      1          How many days feel unsafe@school 30 days
+ 10  Q16       Char      1          How  many times threatened@school 12 mos
+ 11  Q17       Char      1          How many times in fight 12 mos
+ 12  Q18       Char      1          How many times injured in fight 12 mos
+ 13  Q19       Char      1          How many times in fight @ school  12 mos
+ 14  Q2        Char      1          What is your sex
+ 15  Q20       Char      1          Did  boyfriend/girlfriend hit/slap 12 mo
+ 16  Q21       Char      1          Have you been forced to have sex
+ 17  Q22       Char      1          Have you been bullied @ school past 12 mos
+ 18  Q23       Char      1          Ever been electronically bullied 12 mos
+ 19  Q24       Char      1          Ever feel sad or hopeless 12 mos
+ 20  Q25       Char      1          Ever considered suicide 12 mos
+ 21  Q26       Char      1          Ever make suicide plan 12 mos
+ 22  Q27       Char      1          How many times attempt suicide 12 mos
+ 23  Q28       Char      1          Ever injured from suicide attempt 12 mos
+ 24  Q29       Char      1          Ever smoked
+ 25  Q3        Char      1          In what grade are you
+ 26  Q30       Char      1          How old when first smoked
+ 27  Q31       Char      1          How many days smoked 30 days
+ 28  Q32       Char      1          How many cigarettes/day 30 days
+ 29  Q33       Char      1          How did you get cigarettes past 30 days
+ 30  Q34       Char      1          How many days smoke @ school 30 days
+ 31  Q35       Char      1          Have you ever smoked daily
+ 32  Q36       Char      1          Tried to quit smoking past 12 months
+ 33  Q37       Char      1          How many days use snuff past 30 days
+ 34  Q38       Char      1          Days use snuff school property 30 days
+ 35  Q39       Char      1          How many days smoke cigars 30 days
+ 36  Q4        Char      1          Are you Hispanic/Latino
+ 37  Q40       Char      1          How many days drink alcohol
+ 38  Q41       Char      1          How old when first drank alcohol
+ 39  Q42       Char      1          How many days drink alcohol 30 days
+ 40  Q43       Char      1          How many days have 5+ drinks 30 days
+ 41  Q44       Char      1          How did you get alcohol past 30 days
+ 42  Q45       Char      1          How many days drink @ school 30 days
+ 43  Q46       Char      1          How many times smoke marijuana
+ 44  Q47       Char      1          How old when first tried marijuana
+ 45  Q48       Char      1          How many times use marijuana 30 days
+ 46  Q49       Char      1          How many times marijuana@school 30 days
+ 47  Q5        Char      8          What is your race
+ 48  Q50       Char      1          How many times use cocaine
+ 49  Q51       Char      1          How many times use cocaine 30 days
+ 50  Q52       Char      1          How many times sniffed glue
+ 51  Q53       Char      1          How many times used heroin
+ 52  Q54       Char      1          How many times used methamphetamines
+ 53  Q55       Char      1          Ecstasy one or more time
+ 54  Q56       Char      1          How many times used steroids
+ 55  Q57       Char      1          Times prescription drug wo prescription
+ 56  Q58       Char      1          How many times injected drugs
+ 57  Q59       Char      1          Offered drugs @ school 12 mos
+ 58  Q6         Num      8          How tall are you
+ 59  Q60       Char      1          Ever had sex
+ 60  Q61       Char      1          How old at first sex
+ 61  Q62       Char      1          How many sex partners
+ 62  Q63       Char      1          How many sex partners 3 mos
+ 63  Q64       Char      1          Did you use alcohol/drugs @ last sex
+ 64  Q65       Char      1          Did you use condom @ last sex
+ 65  Q66       Char      1          What birth control @ last sex
+ 66  Q67       Char      1          How do you describe your weight
+ 67  Q68       Char      1          What are you trying to do about weight
+ 68  Q69       Char      1          Did you fast to lose weight 30 days
+ 69  Q7         Num      8          How much do you weigh
+ 70  Q70       Char      1          Did you take pill to lose weight 30 days
+ 71  Q71       Char      1          Did you vomit to lose weight 30 days
+ 72  Q72       Char      1          How many times fruit juice 7 days
+ 73  Q73       Char      1          How many times fruit 7 days
+ 74  Q74       Char      1          How many time green salad 7 days
+ 75  Q75       Char      1          How many times potatoes 7 days
+ 76  Q76       Char      1          How many times carrots 7 days
+ 77  Q77       Char      1          How many times other vegetables 7 days
+ 78  Q78       Char      1          How many times drink soda past 7 days
+ 79  Q79       Char      1          Days active 60 min plus past 7 days
+ 80  Q8        Char      1          How often wear bicycle helmet
+ 81  Q80       Char      1          How many hours watch TV
+ 82  Q81       Char      1          How many hours/day play video games
+ 83  Q82       Char      1          How many days go to PE class
+ 84  Q83       Char      1          On how many sports team 12 mos
+ 85  Q84       Char      1          Ever taught about AIDS/HIV @ school
+ 86  Q85       Char      1          Ever been told you have asthma
+ 87  Q86       Char      1          Do you still have asthma
+ 88  Q87       Char      1          Did you text or e-mail while driving
+ 89  Q88       Char      1          Times property stolen at school 12 mos
+ 90  Q89       Char      1          Ever used LSD
+ 91  Q9        Char      1          How often wore  a seat belt
+ 92  Q90       Char      1          How many glass of milk 7 days
+ 93  Q91       Char      1          How often ate breakfast past 7 days
+ 94  Q92       Char      1          Did you do toning exercise 7 days
+ 95  Q93       Char      1          Ever tested for HIV
+ 96  Q94       Char      1          Sunscreen use outside
+ 97  Q95       Char      1          How many times indoor tanning
+ 98  Q96       Char      1          Hours of sleep on school night
+ 99  Q97       Char      1          Talk to teacher @ school about problem
+100  QN10       Num      8          Rode 1+ times with drinking driver
+101  QN11       Num      8          Drove 1+ times when drinking
+102  QN12       Num      8          Carried weapon 1+ times past 30 days
+103  QN13       Num      8          Carried gun 1+ past 30 days
+104  QN14       Num      8          Carried weapon school 1+ past 30 days
+105  QN15       Num      8          Missed school b/c unsafe 1+ 30 days
+106  QN16       Num      8          Threatened at school 1+ times 12 mos
+107  QN17       Num      8          Fought 1+ times 12 mos
+108  QN18       Num      8          Injured/treated 1+ times 12 mos
+109  QN19       Num      8          Fought school 1+ times 12 mos
+110  QN20       Num      8          Hit by bf/gf 12 mos
+111  QN21       Num      8          Forced to have sex
+112  QN22       Num      8          Bullied at school 12 mos
+113  QN23       Num      8          Electronically bullied 12 mos
+114  QN24       Num      8          Sad 2 wks past 12 mos
+115  QN25       Num      8          Considered suicide 12 mos
+116  QN26       Num      8          Made suicide plan 12 mos
+117  QN27       Num      8          Attempted suicide 1+ times 12 mos
+118  QN28       Num      8          Suicide attempt w/injury 12 mos
+119  QN29       Num      8          Ever tried cigarettes
+120  QN30       Num      8          Smoked cigarette before 13
+121  QN31       Num      8          Smoked 1+ past 30 days
+122  QN32       Num      8          Smoked >10 cigarettes/day past 30 days
+123  QN33       Num      8          Got cigarettes in store 30 days
+124  QN34       Num      8          Smoked at school 1+ past 30 days
+125  QN35       Num      8          Smoked daily for 30 days
+126  QN36       Num      8          Among smokers, tried to quit smoking
+127  QN37       Num      8          Used snuff/dip 1+ past 30 days
+128  QN38       Num      8          Used snuff/dip at school 1+ 30 days
+129  QN39       Num      8          Smoked cigars 1+ past 30 days
+130  QN40       Num      8          Had 1 drink on 1+ days in life
+131  QN41       Num      8          Had first drink before 13
+132  QN42       Num      8          Had 1+ drinks past 30 days
+133  QN43       Num      8          Five+ drinks 1+ past 30 days
+134  QN44       Num      8          Someone gave alcohol to me past 30 days
+135  QN45       Num      8          Had 1+ drinks at school 1+ 30 days
+136  QN46       Num      8          Tried marijuana 1+ times in life
+137  QN47       Num      8          Tried marijuana before 13
+138  QN48       Num      8          Used marijuana 1+ times past 30 days
+139  QN49       Num      8          Used marijuana school 1+ times 30 day
+140  QN50       Num      8          Used cocaine 1+ times in life
+141  QN51       Num      8          Used cocaine 1+ times past 30 days
+142  QN52       Num      8          Sniffed glue 1+ times in life
+143  QN53       Num      8          Used heroin 1+ times in life
+144  QN54       Num      8          Used meth 1+ times in life
+145  QN55       Num      8          Used ecstasy 1+ times in life
+146  QN56       Num      8          Took steroids 1+ times in life
+147  QN57       Num      8          Taken prescription drug wo prescription
+148  QN58       Num      8          Injected drugs 1+ times in life
+149  QN59       Num      8          Offered/sold drugs at school 12 mos
+150  QN60       Num      8          Had sex ever
+151  QN61       Num      8          Had sex before 13
+152  QN62       Num      8          Had sex with 4+ people in life
+153  QN63       Num      8          Had sex with 1+ people 3 mos
+154  QN64       Num      8          Of current sex, used alcohol last time
+155  QN65       Num      8          Of current sex, used condom last time
+156  QN66       Num      8          Of current sex, used birth ctrl last sex
+157  QN67       Num      8          Slightly/very overweight
+158  QN68       Num      8          Trying to lose weight
+159  QN69       Num      8          Fasted to lose weight past 30 days
+160  QN70       Num      8          Took pills to lose weight past 30 days
+161  QN71       Num      8          Vomited to lose weight past 30 days
+162  QN72       Num      8          Drank fruit juice past 7 days
+163  QN73       Num      8          Ate fruit past 7 days
+164  QN74       Num      8          Ate green salad past 7 days
+165  QN75       Num      8          Ate potatoes past 7 days
+166  QN76       Num      8          Ate carrots past 7 days
+167  QN77       Num      8          Ate vegetables past 7 days
+168  QN78       Num      8          Drank soda 1+ times/day past 7 days
+169  QN79       Num      8          Active 60 min on 5+ past 7 days
+170  QN8        Num      8          Never/rarely wore bicycle helmet
+171  QN80       Num      8          Watched 3+ hours of TV average day
+172  QN81       Num      8          Played video games 3+ hours/day
+173  QN82       Num      8          Attended PE class 1+ days average week
+174  QN83       Num      8          Played on 1+ sports teams past 12 mos
+175  QN84       Num      8          Taught about AIDS/HIV @ school
+176  QN85       Num      8          Told by doctor/nurse they had asthma
+177  QN86       Num      8          With current asthma
+178  QN87       Num      8          Texted or e-mailed while driving
+179  QN88       Num      8          Property stolen at school 1+ 12 mos
+180  QN89       Num      8          Used LSD 1+ times
+181  QN9        Num      8          Never/rarely wore seat belt
+182  QN90       Num      8          Drank 3+ glasses milk/day past 7 days
+183  QN91       Num      8          Ate breakfast on all of the past 7 days
+184  QN92       Num      8          Strengthened muscles 3+ of past 7 days
+185  QN93       Num      8          Tested for HIV
+186  QN94       Num      8          Mostly or always wear sunscreen
+187  QN95       Num      8          Used 1+ times indoor tanning
+188  QN96       Num      8          Get 8+ hours sleep
+189  QN97       Num      8          Talked to teacher @ school about problem
+190  QNANYTOB   Num      8          Used any tobacco past 30 days
+191  QNDEPO     Num      8          Used depo
+192  QNDEPOPL   Num      8          Used depo or pill
+193  QNDLYPE    Num      8          Attended PE class daily
+194  QNDUAL     Num      8          Used condom and depo or pill
+195  QNFRCIG    Num      8          Smoked on 20 past 30 days
+196  QNFRUIT    Num      8          Ate 2+ fruits 7 days
+197  QNFRVG     Num      8          Ate 5+ fruits/vegetables/day 7 days
+198  QNFRVG2    Num      8          Ate 2+ fruits/5+ veg/day 7 days
+199  QNOBESE    Num      8          Obese
+200  QNOWT      Num      8          Overweight
+201  QNPA0DAY   Num      8          Physically active 0 of past 7 days
+202  QNPA7DAY   Num      8          Physically active 7 of past 7 days
+203  QNVEG      Num      8          Ate 3+ vegetables 7 days
+204  RACEETH   Char      2          Race/Ethnicity
+205  STRATUM    Num      8          Stratum
+206  WEIGHT     Num      8          Analysis weight
+
+-------------------------------------------------------------------------------
+
+                                                  Q2 (sex) by QNOBESE
+
+                                                   The FREQ Procedure
+
+Table of What is your sex by Obese
+
+What is your sex    Obese    Frequency    Percent    Cumulative    Cumulative
+                                                      Frequency       Percent
+---------------------------------------------------------------------
+1                   1                2     50.00             2        50.00
+2                   2                2     50.00             4       100.00
+
+Total Frequency = 4
+

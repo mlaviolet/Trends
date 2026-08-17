@@ -1,0 +1,29 @@
+NOTE: Option OBS changed to 100.
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT anyeruse defined (2 ranges).
+NOTE: FORMAT instype defined (4 ranges).
+NOTE: DATA WORK.nhis
+
+NOTE: Processing inline DATALINES (16 lines)
+
+NOTE: Read 16 rows from DATALINES.
+NOTE: Wrote WORK.nhis (16 rows, 10 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA nhis00_15
+
+
+NOTE: Read 16 rows from nhis.
+NOTE: Wrote nhis00_15 (16 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Ages 18-64.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC SURVEYFREQ data=nhis00_15
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.

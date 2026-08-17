@@ -1,0 +1,606 @@
+                                        CONTENTS OF THE 2000 NHIS PERSONSX FILE
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: personsx
+Observations:  6
+Variables:     557
+
+Variables (in alphabetical order):
+
+  #  Variable  Type    Len  Format    Label
+---  --------  ----  -----  --------  ----------------------------------------
+  1  AB_BL20K   Num      3  PEP548X   Fam inc at/above vs. below $20,000
+  2  AGE_P      Num      3  PEP008X   Age
+  3  ASTATFLG   Num      3  PEP052X   Sample Adult Flag
+  4  CDCMSTAT   Num      3  PEP030X   CDC standard for legal marital status
+  5  CHIP       Num      3  PEP074X   Children's Health Insurance Prog Recode
+  6  CITIZENP   Num      3  PEP517X   Citizenship Status
+  7  COHAB1     Num      3  PEP027X   Cohabitor ever married?
+  8  COHAB2     Num      3  PEP028X   Legal marital status/cohab. respondent
+  9  CSTATFLG   Num      3  PEP053X   Sample Child Flag
+ 10  DAD_DEG    Num      3  PEP041X   Type of relationship with Father
+ 11  DAD_ED     Num      3  PEP046X   Education of Father
+ 12  DOB_M     Char      2  $PEP011X  Month of Birth
+ 13  DOB_Y_P   Char      4  $PEP012X  Year of Birth
+ 14  DOINGLW    Num      3  PEP523X   What was -- doing last week?
+ 15  EDUC       Num      3  PEP520X   Highest level of school completed
+ 16  EDUC_R1    Num      3  PEP521X   Education Recode
+ 17  ERIMPFLG   Num      3  PEP025X   Ethnicity/Race Imputation Flag
+ 18  ERNYR_P    Num      3  PEP530X   {Person's} total earnings in 1999
+ 19  FATHER    Char      2  $PEP042X  Father's person number
+ 20  FGAH       Num      3  PEP027X   Paying lower rent due to govt prgm
+ 21  FMREFLG   Char      1  $PEP036X  Family Reference Person Flag
+ 22  FMRPFLG   Char      1  $PEP038X  Family Respondent Flag
+ 23  FMX       Char      2  $PEP004X  Family Serial Number
+ 24  FM_REF    Char      2  $PEP032X  Person # of family reference person
+ 25  FM_RESP    Num      3  PEP037X   Person # of family respondent
+ 26  FM_SIZE    Num      3  PEP048X   Number of persons in family
+ 27  FM_STRP    Num      3            Family Structure (on the person-level)
+ 28  FM_TYPE    Num      3  PEP049X   Family Type (on the person-level)
+ 29  FRRP       Num      3  PEP034X   Rel to family ref person
+ 30  FSTPMYR    Num      3  PEP554X   Months rec food stamps (last CY)
+ 31  GUARD     Char      2  $PEP044X  Person number of guardian
+ 32  HCSPFYR    Num      3  PEP513X   Amount family spent for medical care
+ 33  HEADST     Num      3  PEP027X   Now attending Head Start?
+ 34  HEADSTEV   Num      3  PEP027X   Ever attended Head Start?
+ 35  HHREFLG   Char      1  $PEP033X  HH Reference Person Flag
+ 36  HHX       Char      6            Household Serial Number
+ 37  HH_REF    Char      2  $PEP032X  Person # of HH reference person
+ 38  HICOSTR1   Num      4  PEP435X   Out-of-pocket premium cost (Plan 2)
+ 39  HICOSTR2   Num      4  PEP435X   Out-of-pocket premium cost (Plan 2)
+ 40  HICOSTR3   Num      4  PEP435X   Out-of-pocket premium cost (Plan 3)
+ 41  HICOSTR4   Num      4  PEP435X   Out-of-pocket premium cost (Plan 4)
+ 42  HIEMPOF    Num      3  PEP027X   Was health ins offered thru workplace?
+ 43  HIKINDA    Num      3  PEP387X   Private hlth ins from employer or work
+ 44  HIKINDB    Num      3  PEP387X   Private hlth ins purchased directly
+ 45  HIKINDC    Num      3  PEP387X   Private health insurance through gov/com
+ 46  HIKINDD    Num      3  PEP387X   Medicare
+ 47  HIKINDE    Num      3  PEP387X   Medi-Gap
+ 48  HIKINDF    Num      3  PEP387X   Medicaid
+ 49  HIKINDG    Num      3  PEP387X   Children's Health Insurance Program
+ 50  HIKINDH    Num      3  PEP387X   Military hlth care/VA
+ 51  HIKINDI    Num      3  PEP387X   CHAMPUS/TRICARE/CHAMP-VA
+ 52  HIKINDJ    Num      3  PEP387X   Indian Health Service
+ 53  HIKINDK    Num      3  PEP387X   State-sponsored health plan
+ 54  HIKINDL    Num      3  PEP387X   Other government program
+ 55  HIKINDM    Num      3  PEP387X   Single service plan
+ 56  HIKINDN    Num      3  PEP387X   No Health Insurance
+ 57  HILAST     Num      3  PEP495X   How long since last had hlth coverage
+ 58  HINOTMYR   Num      3  PEP512X   Months w/o coverage in  past 12 months
+ 59  HINOTYR    Num      3  PEP027X   No hlth coverage during past 12 months
+ 60  HISCOD_I   Num      3  PEP024X   Combined race/ethnicity recode
+ 61  HISPAN_I   Num      3  PEP015X   Hispanic subgroup detail
+ 62  HISPIMPT   Num      3  PEP016X   Type of Hispanic Origin Imputation Flag
+ 63  HISTOP1    Num      3  PEP412X   Persons in family with health insurance
+ 64  HISTOP10   Num      3  PEP412X   Other
+ 65  HISTOP11   Num      3  PEP412X   Never had health insurance
+ 66  HISTOP12   Num      3  PEP412X   Moved from another county/state/country
+ 67  HISTOP13   Num      3  PEP412X   Self-employed
+ 68  HISTOP14   Num      3  PEP412X   No need for it/chooses not to have
+ 69  HISTOP15   Num      3  PEP412X   Got married
+ 70  HISTOP2    Num      3  PEP412X   Got divorced or seperated/death of spous
+ 71  HISTOP3    Num      3  PEP412X   Ineligible due to age/left school
+ 72  HISTOP4    Num      3  PEP412X   Empl doesn't offer cov/or not eligible
+ 73  HISTOP5    Num      3  PEP412X   Cost is too high
+ 74  HISTOP6    Num      3  PEP412X   Insurance company refused coverage
+ 75  HISTOP7    Num      3  PEP412X   Medicaid/Medical plan stopped after preg
+ 76  HISTOP8    Num      3  PEP412X   Lost Medicaid/Medical plan because of ne
+ 77  HISTOP9    Num      3  PEP412X   Lost Medicaid (other)
+ 78  HITYPE1    Num      3  PEP425X   Name of plan (Plan 1)
+ 79  HITYPE2    Num      3  PEP425X   Name of plan (Plan 2)
+ 80  HITYPE3    Num      3  PEP425X   Name of plan (Plan 3)
+ 81  HITYPE4    Num      3  PEP425X   Name of plan (Plan 4)
+ 82  HOSPNO     Num      4  PEP378X   Number of times in hosp overnight, 12m
+ 83  HOUSEOWN   Num      3  PEP550X   Home Tenure Status
+ 84  HPNITE     Num      4  PEP379X   Number of nights in hospital, 12m
+ 85  IHS        Num      3  PEP074X   Indian Health Service Recode
+ 86  IMMUNFLG   Num      3  PEP054X   Child Immunization Flag
+ 87  INCGRP     Num      3  PEP547X   Total Combined Family Income (Grouped)
+ 88  INTV_QRT   Num      3  PEP006X   Interview Quarter
+ 89  LA1AR      Num      3  PEP077X   Any limitation - all persons, all conds
+ 90  LAANTR1    Num      3  PEP287X   Duration of vision prob recode 2
+ 91  LAANTR10   Num      3  PEP287X   Duration of diabetes recode 2
+ 92  LAANTR11   Num      3  PEP287X   Duration of lung prob recode 2
+ 93  LAANTR12   Num      3  PEP287X   Duration of cancer recode 2
+ 94  LAANTR13   Num      3  PEP287X   Duration of birth defect recode 2
+ 95  LAANTR14   Num      3  PEP287X   Duration of mental retardation recode 2
+ 96  LAANTR15   Num      3  PEP287X   Duration of otr dev prob recode 2
+ 97  LAANTR16   Num      3  PEP287X   Duration of senility recode 2
+ 98  LAANTR17   Num      3  PEP287X   Duration of dep/anx/emot prob recode 2
+ 99  LAANTR18   Num      3  PEP287X   Duration of weight prob recode 2
+100  LAANTR19   Num      3  PEP287X   Duration of missing limb/finger recode 2
+101  LAANTR2    Num      3  PEP287X   Duration of hearing prob recode 2
+102  LAANTR20   Num      3  PEP287X   Duration of musculoskel prob recode 2
+103  LAANTR21   Num      3  PEP287X   Duration of circulatory prob recode 2
+104  LAANTR22   Num      3  PEP287X   Duration of endocrine prob recode 2
+105  LAANTR23   Num      3  PEP287X   Duration of nervous sys prob recode 2
+106  LAANTR24   Num      3  PEP287X   Duration of digestive prob recode 2
+107  LAANTR25   Num      3  PEP287X   Duration of genitourinary prob recode 2
+108  LAANTR26   Num      3  PEP287X   Duration of skin prob recode 2
+109  LAANTR27   Num      3  PEP287X   Duration of blood prob recode 2
+110  LAANTR28   Num      3  PEP287X   Duration of benign tumor recode 2
+111  LAANTR29   Num      3  PEP287X   Duration of alcohol/drug prob recode 2
+112  LAANTR3    Num      3  PEP287X   Duration of arthritis prob recode 2
+113  LAANTR30   Num      3  PEP287X   Duration of otr mental prob recode 2
+114  LAANTR31   Num      3  PEP287X   Duration surgical after-effects recode 2
+115  LAANTR32   Num      3  PEP287X   Duration of "old age" recode 2
+116  LAANTR33   Num      3  PEP287X   Duration of fatigue recode 2
+117  LAANTR34   Num      3  PEP287X   Dur pregnancy prob recode 2
+118  LAANTR4    Num      3  PEP287X   Duration of back/neck prob recode 2
+119  LAANTR5    Num      3  PEP287X   Dur fract/bone/joint inj recode 2
+120  LAANTR6    Num      3  PEP287X   Duration of other injury recode 2
+121  LAANTR7    Num      3  PEP287X   Duration of heart prob recode 2
+122  LAANTR8    Num      3  PEP287X   Duration of stroke recode 2
+123  LAANTR9    Num      3  PEP287X   Duration of hypertension recode 2
+124  LAANTR90   Num      3  PEP287X   Duration of otr, N.E.C. prob(1) recode 2
+125  LAANTR91   Num      3  PEP287X   Duration of otr, N.E.C. prob(2) recode 2
+126  LABATH     Num      3  PEP027X   Need help with bath/shower
+127  LABED      Num      3  PEP027X   Need help in/out of bed or chairs
+128  LACHRONR   Num      3  PEP373X   Lim of activ recode by chron cond status
+129  LACNDR1    Num      3  PEP323X   Vision problem condition status
+130  LACNDR10   Num      3  PEP323X   Diabetes condition status
+131  LACNDR11   Num      3  PEP323X   Lung prob condition status
+132  LACNDR12   Num      3  PEP323X   Cancer condition status
+133  LACNDR13   Num      3  PEP323X   Birth defect condition status
+134  LACNDR14   Num      3  PEP323X   Mental retardation condition status
+135  LACNDR15   Num      3  PEP323X   Otr dev prob condition status
+136  LACNDR16   Num      3  PEP323X   Senility condition status
+137  LACNDR17   Num      3  PEP323X   Dep/anx/emot prob condition status
+138  LACNDR18   Num      3  PEP323X   Weight prob condition status
+139  LACNDR19   Num      3  PEP323X   Missing limb/finger condition status
+140  LACNDR2    Num      3  PEP323X   Hearing problem condition status
+141  LACNDR20   Num      3  PEP323X   Musculoskeletal condition status
+142  LACNDR21   Num      3  PEP323X   Circulatory condition status
+143  LACNDR22   Num      3  PEP323X   Endocrine prob condition status
+144  LACNDR23   Num      3  PEP323X   Nervous sys prob condition status
+145  LACNDR24   Num      3  PEP323X   Digestive prob condition status
+146  LACNDR25   Num      3  PEP323X   Genitourinary prob condition status
+147  LACNDR26   Num      3  PEP323X   Skin prob condition status
+148  LACNDR27   Num      3  PEP323X   Blood prob condition status
+149  LACNDR28   Num      3  PEP323X   Benign tumor condition status
+150  LACNDR29   Num      3  PEP323X   Alcohol/drug prob condition status
+151  LACNDR3    Num      3  PEP323X   Arthritis prob condition status
+152  LACNDR30   Num      3  PEP323X   Otr mental prob condition status
+153  LACNDR31   Num      3  PEP323X   Surgical after-effects condition status
+154  LACNDR32   Num      3  PEP323X   "Old age" condition status
+155  LACNDR33   Num      3  PEP323X   Fatigue condition status
+156  LACNDR34   Num      3  PEP323X   Pregnancy prob condition status
+157  LACNDR4    Num      3  PEP323X   Back/neck problem condition status
+158  LACNDR5    Num      3  PEP323X   Fract/bone/joint inj condition status
+159  LACNDR6    Num      3  PEP323X   Other injury condition status
+160  LACNDR7    Num      3  PEP323X   Heart problem condition status
+161  LACNDR8    Num      3  PEP323X   Stroke condition status
+162  LACNDR9    Num      3  PEP323X   Hypertension condition status
+163  LACNDR90   Num      3  PEP323X   Otr, N.E.C. prob(1) condition status
+164  LACNDR91   Num      3  PEP323X   Otr, N.E.C. prob(2) condition status
+165  LACNTR1    Num      3  PEP274X   Duration of visual prob recode 2
+166  LACNTR10   Num      3  PEP274X   Duration bone/joint/muscl prob recode 2
+167  LACNTR11   Num      3  PEP274X   Duration of epilepsy recode 2
+168  LACNTR2    Num      3  PEP274X   Duration of hearing prob recode 2
+169  LACNTR3    Num      3  PEP274X   Duration of speech prob recode 2
+170  LACNTR4    Num      3  PEP274X   Duration asthma/breathing prob recode 2
+171  LACNTR5    Num      3  PEP274X   Duration of birth defect recode 2
+172  LACNTR6    Num      3  PEP274X   Duration of injury recode 2
+173  LACNTR7    Num      3  PEP274X   Duration of mental retardation recode 2
+174  LACNTR8    Num      3  PEP274X   Duration of otr dev prob recode 2
+175  LACNTR9    Num      3  PEP274X   Duration of otr emot/behav prob recode 2
+176  LACNTR90   Num      3  PEP274X   Duration of otr, N.E.C. prob(1) recode 2
+177  LACNTR91   Num      3  PEP274X   Duration of otr, N.E.C. prob(2) recode 2
+178  LADRESS    Num      3  PEP027X   Need help dressing
+179  LAEAT      Num      3  PEP027X   Need help eating
+180  LAHCA1     Num      3  PEP078X   Vision problem causes limitation
+181  LAHCA10    Num      3  PEP078X   Diabetes causes limitation
+182  LAHCA11    Num      3  PEP078X   Lung/breath prob causes limitation
+183  LAHCA12    Num      3  PEP078X   Cancer causes limitation
+184  LAHCA13    Num      3  PEP078X   Birth defect causes limitation
+185  LAHCA14    Num      3  PEP078X   Mental retardation causes limitation
+186  LAHCA15    Num      3  PEP078X   Other devel prob causes limitation
+187  LAHCA16    Num      3  PEP078X   Senility causes limitation
+188  LAHCA17    Num      3  PEP078X   Dep/anx/emot prob causes limitation
+189  LAHCA18    Num      3  PEP078X   Weight prob causes limitation
+190  LAHCA19    Num      3  PEP078X   Missing limb/finger causes limitation
+191  LAHCA2     Num      3  PEP078X   Hearing problem causes limitation
+192  LAHCA20    Num      3  PEP078X   Musculoskel prob causes limitation
+193  LAHCA21    Num      3  PEP078X   Circulatory prob causes limitation
+194  LAHCA22    Num      3  PEP078X   Endocrine prob causes limitation
+195  LAHCA23    Num      3  PEP078X   Nervous sys cond causes limitation
+196  LAHCA24    Num      3  PEP078X   Digestive prob causes limitation
+197  LAHCA25    Num      3  PEP078X   Genitourinary prob causes limitation
+198  LAHCA26    Num      3  PEP078X   Skin prob causes limitation
+199  LAHCA27    Num      3  PEP078X   Blood prob causes limitation
+200  LAHCA28    Num      3  PEP078X   Benign tumor causes limitation
+201  LAHCA29    Num      3  PEP078X   Alcohol or drug prob causes limitation
+202  LAHCA3     Num      3  PEP078X   Arthritis/rheumatism causes limitation
+203  LAHCA30    Num      3  PEP078X   Other mental prob causes limitation
+204  LAHCA31    Num      3  PEP078X   Surgical after-effects causes limitation
+205  LAHCA32    Num      3  PEP078X   "Old age" causes limitation
+206  LAHCA33    Num      3  PEP078X   Fatigue prob causes limitation
+207  LAHCA34    Num      3  PEP078X   Pregnancy-related prob causes limitation
+208  LAHCA4     Num      3  PEP078X   Back/neck prob causes limitation
+209  LAHCA5     Num      3  PEP078X   Fract/bone/joint inj causes limitation
+210  LAHCA6     Num      3  PEP078X   Other injury causes limitation
+211  LAHCA7     Num      3  PEP078X   Heart prob causes limitation
+212  LAHCA8     Num      3  PEP078X   Stroke causes limitation
+213  LAHCA9     Num      3  PEP078X   Hypertension causes limitation
+214  LAHCA90    Num      3  PEP078X   Other, N.E.C. prob (1) causes limitation
+215  LAHCA91    Num      3  PEP078X   Other, N.E.C. prob (2) causes limitation
+216  LAHCC1     Num      3  PEP078X   Vision problem causes limitation
+217  LAHCC10    Num      3  PEP078X   Bone/joint/muscl prob causes limitation
+218  LAHCC11    Num      3  PEP078X   Epilepsy causes limitation
+219  LAHCC2     Num      3  PEP078X   Hearing problem causes limitation
+220  LAHCC3     Num      3  PEP078X   Speech problem causes limitation
+221  LAHCC4     Num      3  PEP078X   Asthma/breathing prob causes limitation
+222  LAHCC5     Num      3  PEP078X   Birth defect causes limitation
+223  LAHCC6     Num      3  PEP078X   Injury causes limitation
+224  LAHCC7     Num      3  PEP078X   Mental retardation causes limitation
+225  LAHCC8     Num      3  PEP078X   Other devel prob causes limitation
+226  LAHCC9     Num      3  PEP078X   Other emot/behav prob causes limitation
+227  LAHCC90    Num      3  PEP078X   Other, N.E.C. prob (1) causes limitation
+228  LAHCC91    Num      3  PEP078X   Other, N.E.C. prob (2) causes limitation
+229  LAHOME     Num      3  PEP027X   Need help getting around in home
+230  LATOILT    Num      3  PEP027X   Does -- need help using the toilet?
+231  LCCNDR1    Num      3  PEP323X   Vision problem condition status
+232  LCCNDR10   Num      3  PEP323X   Bone/joint/muscl prob condition status
+233  LCCNDR11   Num      3  PEP323X   Epilepsy condition status
+234  LCCNDR2    Num      3  PEP323X   Hearing problem condition status
+235  LCCNDR3    Num      3  PEP323X   Speech problem condition status
+236  LCCNDR4    Num      3  PEP323X   Asthma/breath prob condition status
+237  LCCNDR5    Num      3  PEP323X   Birth defect condition status
+238  LCCNDR6    Num      3  PEP323X   Injury condition status
+239  LCCNDR7    Num      3  PEP323X   Mental retardation condition status
+240  LCCNDR8    Num      3  PEP323X   Otr dev prob condition status
+241  LCCNDR9    Num      3  PEP323X   Otr emot/behav prob condition status
+242  LCCNDR90   Num      3  PEP323X   Otr, N.E.C prob (1) condition status
+243  LCCNDR91   Num      3  PEP323X   Otr, N.E.C prob (2) condition status
+244  LCONDRT    Num      3  PEP372X   Chronic cond rec for person with LA
+245  LG_MSTAT   Num      3  PEP029X   Legal marital status
+246  LHCALN1    Num      3  PEP079X   Duration of vision prob: # of units
+247  LHCALN10   Num      3  PEP079X   Duration of diabetes: # of units
+248  LHCALN11   Num      3  PEP079X   Duration of lung prob: # of units
+249  LHCALN12   Num      3  PEP079X   Duration of cancer: # of units
+250  LHCALN13   Num      3  PEP095X   Duration of birth defect: # of units
+251  LHCALN14   Num      3  PEP079X   Duration mental retardation: # of units
+252  LHCALN15   Num      3  PEP079X   Duration of otr dev prob: # of units
+253  LHCALN16   Num      3  PEP079X   Duration of senility: # of units
+254  LHCALN17   Num      3  PEP079X   Duration dep/anx/emot prob: # of units
+255  LHCALN18   Num      3  PEP079X   Duration of weight prob: # of units
+256  LHCALN19   Num      3  PEP079X   Duration missing limb/finger: # of units
+257  LHCALN2    Num      3  PEP079X   Duration of hearing prob: # of units
+258  LHCALN20   Num      3  PEP079X   Duration of musculoskel prob: # of units
+259  LHCALN21   Num      3  PEP079X   Duration of circulatory prob: # of units
+260  LHCALN22   Num      3  PEP079X   Duration of endocrine prob: # of units
+261  LHCALN23   Num      3  PEP079X   Duration of nervous sys prob: # of units
+262  LHCALN24   Num      3  PEP079X   Duration of digestive prob: # of units
+263  LHCALN25   Num      3  PEP079X   Duration genitourinary prob: # of units
+264  LHCALN26   Num      3  PEP079X   Duration of skin prob: # of units
+265  LHCALN27   Num      3  PEP079X   Duration of blood prob: # of units
+266  LHCALN28   Num      3  PEP079X   Duration of benign tumor: # of units
+267  LHCALN29   Num      3  PEP079X   Duration alcohol/drug prob: # of units
+268  LHCALN3    Num      3  PEP079X   Duration of arthritis prob: # of units
+269  LHCALN30   Num      3  PEP079X   Duration of otr mental prob: # of units
+270  LHCALN31   Num      3  PEP079X   Duration surgical after-effects: # units
+271  LHCALN32   Num      3  PEP255X   Duration of "old age": # of units
+272  LHCALN33   Num      3  PEP079X   Duration of fatigue: # of units
+273  LHCALN34   Num      3  PEP079X   Dur pregnancy prob: # of units
+274  LHCALN4    Num      3  PEP079X   Duration of back/neck prob: # of units
+275  LHCALN5    Num      3  PEP079X   Dur fract/bone/joint inj: # of units
+276  LHCALN6    Num      3  PEP079X   Duration of other injury: # of units
+277  LHCALN7    Num      3  PEP079X   Duration of heart prob: # of units
+278  LHCALN8    Num      3  PEP079X   Duration of stroke: # of units
+279  LHCALN9    Num      3  PEP079X   Duration of hypertension: # of units
+280  LHCALN90   Num      3  PEP079X   Duration otr, N.E.C. prob (1): # units
+281  LHCALN91   Num      3  PEP079X   Duration otr, N.E.C. prob (2): # units
+282  LHCALT1    Num      3  PEP080X   Duration of vision prob: Time unit
+283  LHCALT10   Num      3  PEP080X   Duration of diabetes: Time unit
+284  LHCALT11   Num      3  PEP080X   Duration of lung prob: Time unit
+285  LHCALT12   Num      3  PEP080X   Duration of cancer: Time unit
+286  LHCALT13   Num      3  PEP080X   Duration of birth defect: Time unit
+287  LHCALT14   Num      3  PEP080X   Duration mental retardation: Time unit
+288  LHCALT15   Num      3  PEP080X   Duration of otr dev prob: Time unit
+289  LHCALT16   Num      3  PEP080X   Duration of senility: Time unit
+290  LHCALT17   Num      3  PEP080X   Duration of dep/anx/emot prob: Time unit
+291  LHCALT18   Num      3  PEP080X   Duration of weight prob: Time unit
+292  LHCALT19   Num      3  PEP080X   Duration missing limb/finger: Time unit
+293  LHCALT2    Num      3  PEP080X   Duration of hearing prob: Time unit
+294  LHCALT20   Num      3  PEP080X   Duration of musculoskel prob: Time unit
+295  LHCALT21   Num      3  PEP080X   Duration of circulatory prob: Time unit
+296  LHCALT22   Num      3  PEP080X   Duration of endocrine prob: Time unit
+297  LHCALT23   Num      3  PEP080X   Duration of nervous sys prob: Time unit
+298  LHCALT24   Num      3  PEP080X   Duration of digestive prob: Time unit
+299  LHCALT25   Num      3  PEP080X   Duration genitourinary prob: Time unit
+300  LHCALT26   Num      3  PEP080X   Duration of skin prob: Time unit
+301  LHCALT27   Num      3  PEP080X   Duration of blood prob: Time unit
+302  LHCALT28   Num      3  PEP080X   Duration of benign tumor: Time unit
+303  LHCALT29   Num      3  PEP080X   Duration of alcohol/drug prob: Time unit
+304  LHCALT3    Num      3  PEP080X   Duration of arthritis prob: Time unit
+305  LHCALT30   Num      3  PEP080X   Duration of otr mental prob: Time unit
+306  LHCALT31   Num      3  PEP080X   Dur of surgical after-effects: Time unit
+307  LHCALT32   Num      3  PEP256X   Duration of "old age": Time unit
+308  LHCALT33   Num      3  PEP080X   Duration of fatigue: Time unit
+309  LHCALT34   Num      3  PEP080X   Dur pregnancy prob: Time unit
+310  LHCALT4    Num      3  PEP080X   Duration of back/neck prob: Time unit
+311  LHCALT5    Num      3  PEP080X   Duration fract/bone/joint inj: Time unit
+312  LHCALT6    Num      3  PEP080X   Duration of other injury: Time unit
+313  LHCALT7    Num      3  PEP080X   Duration of heart prob: Time unit
+314  LHCALT8    Num      3  PEP080X   Duration of stroke: Time unit
+315  LHCALT9    Num      3  PEP080X   Duration of hypertension: Time unit
+316  LHCALT90   Num      3  PEP080X   Duration otr, N.E.C. prob (1): Time unit
+317  LHCALT91   Num      3  PEP080X   Duration otr, N.E.C. prob (2): Time unit
+318  LHCALY1    Num      3  PEP133X   Duration of vision prob (in years)
+319  LHCALY10   Num      3  PEP133X   Duration of diabetes (in years)
+320  LHCALY11   Num      3  PEP133X   Duration of lung prob (in years)
+321  LHCALY12   Num      3  PEP133X   Duration of cancer (in years)
+322  LHCALY13   Num      3  PEP133X   Duration of birth defect (in years)
+323  LHCALY14   Num      3  PEP133X   Duration of mental retardation (in yrs)
+324  LHCALY15   Num      3  PEP133X   Duration of otr dev prob (in years)
+325  LHCALY16   Num      3  PEP133X   Duration of senility (in years)
+326  LHCALY17   Num      3  PEP133X   Duration of dep/anx/emot prob (in years)
+327  LHCALY18   Num      3  PEP133X   Duration of weight prob (in years)
+328  LHCALY19   Num      3  PEP133X   Duration of missing limb/finger (in yrs)
+329  LHCALY2    Num      3  PEP133X   Duration of hearing prob (in years)
+330  LHCALY20   Num      3  PEP133X   Duration of musculoskel prob (in years)
+331  LHCALY21   Num      3  PEP133X   Duration of circulatory prob (in years)
+332  LHCALY22   Num      3  PEP133X   Duration of endocrine prob (in years)
+333  LHCALY23   Num      3  PEP133X   Duration of nervous sys prob (in years)
+334  LHCALY24   Num      3  PEP133X   Duration of digestive prob (in years)
+335  LHCALY25   Num      3  PEP133X   Duration of genitourinary prob (in yrs)
+336  LHCALY26   Num      3  PEP133X   Duration of skin prob (in years)
+337  LHCALY27   Num      3  PEP133X   Duration of blood prob (in years)
+338  LHCALY28   Num      3  PEP133X   Duration of benign tumor (in years)
+339  LHCALY29   Num      3  PEP133X   Duration of alcohol/drug prob (in yrs)
+340  LHCALY3    Num      3  PEP133X   Duration of arthritis prob (in years)
+341  LHCALY30   Num      3  PEP133X   Duration of otr mental prob (in years)
+342  LHCALY31   Num      3  PEP133X   Duration surgical after-effects (in yrs)
+343  LHCALY32   Num      3  PEP133X   Duration of "old age" (in years)
+344  LHCALY33   Num      3  PEP133X   Duration of fatigue (in years)
+345  LHCALY34   Num      3  PEP133X   Dur pregnancy prob (in years)
+346  LHCALY4    Num      3  PEP133X   Duration of back/neck prob (in years)
+347  LHCALY5    Num      3  PEP133X   Duration fract/bone/joint inj (in yrs)
+348  LHCALY6    Num      3  PEP133X   Duration of other injury (in years)
+349  LHCALY7    Num      3  PEP133X   Duration of heart prob (in years)
+350  LHCALY8    Num      3  PEP133X   Duration of stroke (in years)
+351  LHCALY9    Num      3  PEP133X   Duration of hypertension (in years)
+352  LHCALY90   Num      3  PEP133X   Duration other N.E.C. prob (1) (in yrs)
+353  LHCALY91   Num      3  PEP133X   Duration other, N.E.C. prob (2) (in yrs)
+354  LHCCLN1    Num      3  PEP079X   Duration of vision prob: # of units
+355  LHCCLN10   Num      3  PEP079X   Duration bone/joint/muscl prob: # units
+356  LHCCLN11   Num      3  PEP079X   Duration of epilepsy: # of units
+357  LHCCLN2    Num      3  PEP079X   Duration of hearing prob: # of units
+358  LHCCLN3    Num      3  PEP079X   Duration of speech prob: # of units
+359  LHCCLN4    Num      3  PEP079X   Duration asthma/breath prob: # of units
+360  LHCCLN5    Num      3  PEP095X   Duration of birth defect: # of units
+361  LHCCLN6    Num      3  PEP079X   Duration of injury: # of units
+362  LHCCLN7    Num      3  PEP079X   Duration of mental retardation: # units
+363  LHCCLN8    Num      3  PEP079X   Duration of otr dev prob: # of units
+364  LHCCLN9    Num      3  PEP079X   Duration of otr emot/behav prob: # units
+365  LHCCLN90   Num      3  PEP079X   Duration otr, N.E.C. prob (1): # of unit
+366  LHCCLN91   Num      3  PEP079X   Duration otr, N.E.C. prob(2): # of units
+367  LHCCLT1    Num      3  PEP080X   Duration of vision prob: Time unit
+368  LHCCLT10   Num      3  PEP080X   Dur bone/joint/muscl prob: Time unit
+369  LHCCLT11   Num      3  PEP080X   Duration of epilepsy: Time unit
+370  LHCCLT2    Num      3  PEP080X   Duration of hearing prob: Time unit
+371  LHCCLT3    Num      3  PEP080X   Duration of speech prob: Time unit
+372  LHCCLT4    Num      3  PEP080X   Duration asthma/breath prob: Time unit
+373  LHCCLT5    Num      3  PEP080X   Duration of birth defect: Time unit
+374  LHCCLT6    Num      3  PEP080X   Duration of injury: Time unit
+375  LHCCLT7    Num      3  PEP080X   Duration mental retardation: Time unit
+376  LHCCLT8    Num      3  PEP080X   Duration of otr dev prob: Time unit
+377  LHCCLT9    Num      3  PEP080X   Duration otr emot/behav prob: Time unit
+378  LHCCLT90   Num      3  PEP080X   Duration otr, N.E.C. prob(1): Time unit
+379  LHCCLT91   Num      3  PEP080X   Duration otr, N.E.C. prob (2): Time unit
+380  LHCCLY1    Num      3  PEP081X   Duration of vision prob (in years)
+381  LHCCLY10   Num      3  PEP081X   Dur of bone/joint/muscl prob (in yrs)
+382  LHCCLY11   Num      3  PEP081X   Duration of epilepsy (in years)
+383  LHCCLY2    Num      3  PEP081X   Duration of hearing prob (in years)
+384  LHCCLY3    Num      3  PEP081X   Duration of speech prob (in years)
+385  LHCCLY4    Num      3  PEP081X   Duration of asthma/breathing prob (yrs)
+386  LHCCLY5    Num      3  PEP081X   Duration of birth defect (in years)
+387  LHCCLY6    Num      3  PEP081X   Duration of injury (in years)
+388  LHCCLY7    Num      3  PEP081X   Duration of mental retardation (in yrs)
+389  LHCCLY8    Num      3  PEP081X   Duration of otr dev prob (in years)
+390  LHCCLY9    Num      3  PEP081X   Duration of otr emot/behav prob (in yrs)
+391  LHCCLY90   Num      3  PEP081X   Duration other, N.E.C. prob(1) (in yrs)
+392  LHCCLY91   Num      3  PEP081X   Duration other, N.E.C. prob (2) (in yrs)
+393  MACHMD     Num      3  PEP408X   Any doc, choose from list, doc assigned
+394  MAJR_ACT   Num      3  PEP529X   Major activity in last week
+395  MAPCMD     Num      3  PEP027X   Primary care physician for routine care
+396  MAREF      Num      3  PEP027X   Need a referral for special care
+397  MCCHOICE   Num      3  PEP027X   Enrolled in Medicare Plus Choice
+398  MCHMO      Num      3  PEP027X   Is - - signed up with an HMO?
+399  MCPART     Num      3  PEP402X   Type of Medicare coverage
+400  MCPAYPRE   Num      3  PEP027X   More comprehensive benefit plan
+401  MCREF      Num      3  PEP027X   Need a referral for special care
+402  MEDICAID   Num      3  PEP401X   Medicaid coverage recode
+403  MEDICARE   Num      3  PEP401X   Medicare coverage recode
+404  MGCHMD1    Num      3  PEP437X   Doctor choice (Plan 1)
+405  MGCHMD2    Num      3  PEP437X   Doctor choice (Plan 2)
+406  MGCHMD3    Num      3  PEP437X   Doctor choice (Plan 3)
+407  MGCHMD4    Num      3  PEP437X   Doctor choice (Plan 4)
+408  MGPREF1    Num      3  PEP027X   Private referral (plan 1)
+409  MGPREF2    Num      3  PEP027X   Private referral (plan 2)
+410  MGPREF3    Num      3  PEP027X   Private referral (plan 3)
+411  MGPREF4    Num      3  PEP027X   Private referral (plan 4)
+412  MGPRMD1    Num      3  PEP027X   Preferred list (Plan 1)
+413  MGPRMD2    Num      3  PEP027X   Preferred list (Plan 2)
+414  MGPRMD3    Num      3  PEP027X   Preferred list (Plan 3)
+415  MGPRMD4    Num      3  PEP027X   Preferred list (Plan 4)
+416  MGPYMD1    Num      3  PEP027X   Out of plan use (Plan 1)
+417  MGPYMD2    Num      3  PEP027X   Out of plan use (Plan 2)
+418  MGPYMD3    Num      3  PEP027X   Out of plan use (Plan 3)
+419  MGPYMD4    Num      3  PEP027X   Out of plan use (Plan 4)
+420  MILITARY   Num      3  PEP490X   Military coverage recode
+421  MILTRYDS   Num      3  PEP027X   Ever honorably discharged (active duty)?
+422  MOM_DEG    Num      3  PEP041X   Type of relationship with Mother
+423  MOM_ED     Num      3  PEP046X   Education of Mother
+424  MOTHER    Char      2  $PEP040X  Mother's person number
+425  MRACBP_I   Num      3  PEP022X   Race coded to a single race group
+426  MRACRP_I   Num      3  PEP021X   Race coded to a single race group
+427  MSASIZEP   Num      3  PEP056X   Geographic Distribution - MSA size
+428  NOTCOV     Num      3  PEP494X   Coverage status as used in Health US
+429  NOWAF      Num      3  PEP051X   Armed Forces - active duty
+430  ORIGIMPT   Num      3  PEP014X   Hispanic Origin Imputation Flag
+431  ORIGIN_I   Num      3  PEP013X   Hispanic Ethnicity
+432  OTHERGOV   Num      3  PEP074X   Other government programs Recode
+433  OTHERPUB   Num      3  PEP074X   Other State-Sponsored Health Plan Recode
+434  P10DVYR    Num      3  PEP074X   Did - - receive care 10+ times, 12m
+435  PARENTS    Num      3  PEP045X   Parent(s) present in the family
+436  PCHLDSP    Num      3  PEP074X   Rec'd inc from child support
+437  PDIVD      Num      3  PEP074X   Rec'd div from stocks/funds/etc
+438  PDMED12M   Num      3  PEP074X   Was med care delayed for - - (cost), 12m
+439  PFSTP      Num      3  PEP074X   Person author to rec fd stmps (last CY)
+440  PHCDV2W    Num      3  PEP074X   Did - - see hlth prof in office etc, 2wk
+441  PHCDVN2W   Num      3  PEP385X   Number of times VISITED hlth prof, 2wk
+442  PHCHM2W    Num      3  PEP074X   Did - - rec HOME care by hlth prof, 2 wk
+443  PHCHMN2W   Num      3  PEP381X   Number of HOME visits by hlth prof, 2wk
+444  PHCPH2WR   Num      3  PEP074X   Did - - have a CALL to hlth prof, 2 wk
+445  PHCPHN2W   Num      3  PEP383X   Number of PHONE calls to hlth prof, 2wk
+446  PHOSPYR    Num      3  PEP074X   Was - - in a hospital OVERNIGHT, 12m
+447  PHSTAT     Num      3  PEP374X   Reported health status
+448  PINCOT     Num      3  PEP074X   Rec'd inc from any other source
+449  PINTRSTR   Num      3  PEP074X   Did -- rec inc from savings, investments
+450  PLAADL     Num      3  PEP027X   Does -- need help w/ADL
+451  PLAIADL    Num      3  PEP027X   Need help with IADL
+452  PLAPLYLM   Num      3  PEP027X   Limited in kind/amount play
+453  PLAPLYUN   Num      3  PEP027X   Is -- able to play AT ALL
+454  PLAREMEM   Num      3  PEP074X   Limited by dif remembering
+455  PLAWALK    Num      3  PEP074X   Difficulty walking w/o equip
+456  PLAWKLIM   Num      3  PEP073X   Limited in kind/amt of work
+457  PLAWKNOW   Num      3  PEP027X   Is -- unable to work due to health prob?
+458  PLIMANY    Num      3  PEP076X   Is -- limited in ANY (other) WAY?
+459  PLNMGD1    Num      3  PEP436X   Type of plan (Plan 1)
+460  PLNMGD2    Num      3  PEP436X   Type of plan (Plan 2)
+461  PLNMGD3    Num      3  PEP436X   Type of plan (Plan 3)
+462  PLNMGD4    Num      3  PEP436X   Type of plan (Plan 4)
+463  PLNPAY11   Num      3  PEP412X   Paid for by self or family (Plan 1)
+464  PLNPAY12   Num      3  PEP412X   Paid for by self or family (Plan 2)
+465  PLNPAY13   Num      3  PEP412X   Paid for by self or family (Plan 3)
+466  PLNPAY14   Num      3  PEP412X   Paid for by self or family (Plan 4)
+467  PLNPAY21   Num      3  PEP412X   Paid for by employer or union (Plan 1)
+468  PLNPAY22   Num      3  PEP412X   Paid for by employer or union (Plan 2)
+469  PLNPAY23   Num      3  PEP412X   Paid for by employer or union (Plan 3)
+470  PLNPAY24   Num      3  PEP412X   Paid for by employer or union (Plan 4)
+471  PLNPAY31   Num      3  PEP412X   Paid by someone outside household Plan 1
+472  PLNPAY32   Num      3  PEP412X   Paid by someone outside household Plan 2
+473  PLNPAY33   Num      3  PEP412X   Paid by someone outside household Plan 3
+474  PLNPAY34   Num      3  PEP412X   Paid by someone outside household Plan 4
+475  PLNPAY41   Num      3  PEP412X   Paid for by Medicare (Plan 1)
+476  PLNPAY42   Num      3  PEP412X   Paid for by Medicare (Plan 2)
+477  PLNPAY43   Num      3  PEP412X   Paid for by Medicare (Plan 3)
+478  PLNPAY44   Num      3  PEP412X   Paid for by Medicare (Plan 4)
+479  PLNPAY51   Num      3  PEP412X   Paid for by Medicaid (Plan 1)
+480  PLNPAY52   Num      3  PEP412X   Paid for by Medicaid (Plan 2)
+481  PLNPAY53   Num      3  PEP412X   Paid for by Medicaid (Plan 3)
+482  PLNPAY54   Num      3  PEP412X   Paid for by Medicaid (Plan 4)
+483  PLNPAY61   Num      3  PEP412X   Paid for by CHIP (Plan 1)
+484  PLNPAY62   Num      3  PEP412X   Paid for by CHIP (Plan 2)
+485  PLNPAY63   Num      3  PEP412X   Paid for by CHIP (Plan 3)
+486  PLNPAY64   Num      3  PEP412X   Paid for by CHIP (Plan 4)
+487  PLNPAY71   Num      3  PEP412X   Paid for by government program (Plan 1)
+488  PLNPAY72   Num      3  PEP412X   Paid for by government program (Plan 2)
+489  PLNPAY73   Num      3  PEP412X   Paid for by government program (Plan 3)
+490  PLNPAY74   Num      3  PEP412X   Paid for by government program (Plan 4)
+491  PLNWRK1    Num      3  PEP427X   Originally through work or union (Plan 1
+492  PLNWRK2    Num      3  PEP427X   Originally thrgh work or union (Plan 2)
+493  PLNWRK3    Num      3  PEP427X   Originally thrgh work or union (Plan 3)
+494  PLNWRK4    Num      3  PEP427X   Originally thrgh work or union (Plan 4)
+495  PNMED12M   Num      3  PEP074X   Did - - NOT get medical care (cost), 12m
+496  POPENS     Num      3  PEP074X   Rec inc from any otr pension
+497  POWBEN     Num      3  PEP074X   Rec'd otr govt assistance
+498  PPENS      Num      3  PEP074X   Rec inc from otr pensions
+499  PRIVATE    Num      3  PEP401X   Private health insurance coverage recode
+500  PSAL       Num      3  PEP027X   Rec inc from wage/sal (last CY)
+501  PSDAPL     Num      3  PEP074X   Ever applied for SSDI
+502  PSEINC     Num      3  PEP027X   Rec inc from self-employ (last CY)
+503  PSPEDEIS   Num      3  PEP027X   Does -- receive Spec Ed or EIS?
+504  PSSAPL     Num      3  PEP074X   Ever applied for SSI
+505  PSSI       Num      3  PEP074X   Rec'd inc from SSI
+506  PSSID      Num      3  PEP027X   Rec'd SSI due to disability
+507  PSSRR      Num      3  PEP074X   Rec inc from SS or RR (last CY)
+508  PSSRRD     Num      3  PEP027X   Rec'd benefit due to disability
+509  PSSRRDB    Num      3  PEP027X   Rec'd SS or RR as disability benefit
+510  PSU        Num      3            PSU for variance estimation
+511  PTANF      Num      3  PEP074X   Rec'd inc from Welfare/TANF
+512  PWIC       Num      3  PEP027X   Rec'd WIC benefits
+513  PX        Char      2  $PEP005X  Person Number
+514  RACEIMPT   Num      3  PEP020X   Race Imputation Flag
+515  RACERP_I   Num      3  PEP019X   OMB groups w/multiple race
+516  RACREC_I   Num      3  PEP023X   Race Recode
+517  RAT_CAT    Num      3  PEP549X   Ratio of fam inc to 1999 pov threshold
+518  RCDT1P_I   Num      3  PEP017X   Race coded to single/multiple race group
+519  RC_SMP_I   Num      3  PEP018X   Summary for single/multiple race groups
+520  RECTYPE    Num      3  PEP001X   Record Type
+521  REGION     Num      3  PEP055X   Region
+522  REGIONBR   Num      3  PEP514X   Region of Birth Recode 1
+523  RRP        Num      3  PEP031X   Relationship to HH reference person
+524  R_AGE1     Num      3  PEP009X   Age Recode #1
+525  R_AGE2     Num      3  PEP010X   Age Recode #2
+526  R_MARITL   Num      3  PEP026X   Marital status
+527  SEX        Num      3  PEP007X   Sex
+528  SIB_DEG    Num      3  PEP039X   Degree of sib rel to HH ref person
+529  SINGLE     Num      3  PEP411X   Single service plan recode
+530  SRVY_YR    Num      4  PEP002X   Survey Year
+531  SSTYPEA    Num      3  PEP412X   Accidents
+532  SSTYPEB    Num      3  PEP412X   AIDS care
+533  SSTYPEC    Num      3  PEP412X   Cancer treatment
+534  SSTYPED    Num      3  PEP412X   Catastrophic care
+535  SSTYPEE    Num      3  PEP412X   Dental care
+536  SSTYPEF    Num      3  PEP412X   Disability insurance
+537  SSTYPEG    Num      3  PEP412X   Hospice care
+538  SSTYPEH    Num      3  PEP412X   Hospitalization only
+539  SSTYPEI    Num      3  PEP412X   Long-term care
+540  SSTYPEJ    Num      3  PEP412X   Prescriptions
+541  SSTYPEK    Num      3  PEP412X   Vision care
+542  SSTYPEL    Num      3  PEP412X   Other
+543  STRATUM    Num      4            Stratum for variance estimation
+544  TANFMYR    Num      3  PEP554X   Months rec Welfare/TANF (last CY)
+545  USBRTH_P   Num      3  PEP013X   Was -- born in U.S. (excl U.S. terr*)?
+546  WHONAM1    Num      3  PEP426X   Plan in whose name (Plan 1)
+547  WHONAM2    Num      3  PEP426X   Plan in whose name (Plan 2)
+548  WHONAM3    Num      3  PEP426X   Plan in whose name (Plan 3)
+549  WHONAM4    Num      3  PEP426X   Plan in whose name (Plan 4)
+550  WHYNOWRK   Num      3  PEP526X   Main reason for not working last week
+551  WRKFTALL   Num      3  PEP027X   Does -- usually work full time?
+552  WRKHRS     Num      3  PEP524X   Total hours worked LAST week (all jobs)
+553  WRKLYR     Num      3  PEP027X   Did -- work for pay in last year?
+554  WRKMYR     Num      3  PEP512X   Months in {last yr} person had 1+ jobs
+555  WTFA       Num      8            Weight - Final Annual
+556  WTIA       Num      8            Weight - Interim Annual
+557  YRSINUS    Num      3  PEP516X   Years that -- has been in the U.S.
+
+-------------------------------------------------------------------------------
+
+                                      FREQUENCY REPORT FOR 2000 NHIS PERSONSX FILE
+
+                                                   The FREQ Procedure
+
+Table of Highest level of school completed by Sex
+
+Highest level of school completed     Sex       Frequency    Percent    Cumulative    Cumulative
+                                                                         Frequency       Percent
+----------------------------------------------------------------------------------------
+Grades 1 - 11                         Female         2857     33.13          2857        33.13
+12th grade, no diploma                Male           3040     35.25          5897        68.38
+HIGH SCHOOL GRADUATE                  Male           1523     17.66          7420        86.04
+AA degree: technical or vocational    Female         1204     13.96          8624       100.00
+
+Total Frequency = 8624
+
+                                      FREQUENCY REPORT FOR 2000 NHIS PERSONSX FILE
+
+                                                   The FREQ Procedure
+
+Table of Highest level of school completed by Sex
+
+Highest level of school completed     Sex       Frequency    Percent    Cumulative    Cumulative
+                                                                         Frequency       Percent
+----------------------------------------------------------------------------------------
+Grades 1 - 11                         Female            2     33.33             2        33.33
+12th grade, no diploma                Male              2     33.33             4        66.67
+HIGH SCHOOL GRADUATE                  Male              1     16.67             5        83.33
+AA degree: technical or vocational    Female            1     16.67             6       100.00
+
+Total Frequency = 6
+

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_yrbss_2011_loader",
+  "source_file": "YRBSS/YRBS_2011_SAS_Input_Program.sas",
+  "source_blob_sha": "15d8c0394e0fe5dbc8ff4ef55dd88a9b4211f001",
+  "source_commit": "41210f201f3f123422112f885430ed81511eb305",
+  "notes": "2011 Youth Risk Behavior Survey loader: reproduces the full 206-variable INPUT statement (columns 17-389, mixing column-range fields like 'Q1 $ 17-17' with @n pointer fields like '@364 WEIGHT 10.4') and the full LABEL block verbatim from the repo. Two substitutions: (1) the repo's INFILE read a local ASCII extract (c:\\yrbs2011\\yrbs2011.dat, not in the repo) -- replaced with inline CARDS carrying 4 synthetic 400-column fixed-width records built at the exact column positions the INPUT statement reads. (2) The repo's FORMAT block (Q1 $H1S. Q2 $H2S. ... raceeth $Hrce.) is dropped -- those value formats are defined in a companion 'YRBS_2011_SAS_Format_Program.sas' that the repo references by name but does not include, so there is no format library to attach; the INPUT and LABEL statements this bundle exercises are unchanged either way. Appended a PROC CONTENTS + PROC FREQ (not in the original, which only builds the dataset) to demonstrate the load succeeded, mirroring the pattern the repo's own NHIS/data/2000/personsx.sas uses after its INPUT block."
+}

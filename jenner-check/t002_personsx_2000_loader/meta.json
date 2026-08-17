@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_personsx_2000_loader",
+  "source_file": "NHIS/data/2000/personsx.sas",
+  "source_blob_sha": "000e1aa4ef5c03a772bc153ab30deb5bc81095d4",
+  "source_commit": "41210f201f3f123422112f885430ed81511eb305",
+  "notes": "NCHS 2000 NHIS PERSONSX loader: PROC FORMAT (99 VALUE lists) + a 557-variable, 789-column fixed-width INPUT + LENGTH + LABEL + FORMAT assignment, then the file's own PROC CONTENTS and two PROC FREQ (EDUC*SEX, weighted by WTFA and unweighted). Every format list, LENGTH entry, INPUT column range, LABEL and FORMAT assignment is byte-identical to the source. Two substitutions: (1) the repo's INFILE read a local ASCII extract (C:\\NHIS2000\\PERSONSX.DAT, not in the repo) -- replaced with inline CARDS carrying 6 synthetic 789-column fixed-width records built at the exact column positions the INPUT statement reads (demographic fields set: RECTYPE/SRVY_YR/HHX/FMX/PX/INTV_QRT/SEX/AGE_P/R_AGE1/R_AGE2/R_MARITL/REGION/WTFA/WTIA/STRATUM/PSU/EDUC/PWIC; everything else blank/missing). (2) One column pointer, 'WTIA 91-96 .1' (implied one decimal place), is read as a plain integer instead of with the .d decimal-place modifier -- that modifier trips a genuine Jenner parser bug (confirmed by sas-expert; filed as a regression test in set/, not shipped here) that rejects the whole script, so this bundle sidesteps it exactly as any unsupported-construct workaround would. LIBNAME NHIS/LIBRARY (local disk paths) dropped since the DATA step targets a plain WORK table and PROC FORMAT no longer needs a LIBRARY= target."
+}

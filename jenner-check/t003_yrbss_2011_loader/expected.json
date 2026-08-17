@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-08-17T12:50:00Z",
+  "_captured_run_id": "r_0d87ea85d16d4cd69f7a600a6ba8b81c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote yrbs2011 (4 rows, 206 columns).",
+    "NOTE: PROC CONTENTS completed: 4 observations, 206 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
